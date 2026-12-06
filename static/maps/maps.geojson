@@ -10014,6 +10014,82 @@
           ]
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Michaelbeuern",
+        "ae": "2,5m",
+        "owner": "ASKÖ Henndorf Orienteering",
+        "club": "AHD",
+        "creationDate": 2026,
+        "createdBy": ["Josef Wimmer"]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.024451593497758,
+              48.017429665284595
+            ],
+            [
+              13.034369892150409,
+              48.017429665284595
+            ],
+            [
+              13.034369892150409,
+              48.02223195118833
+            ],
+            [
+              13.024451593497758,
+              48.02223195118833
+            ],
+            [
+              13.024451593497758,
+              48.017429665284595
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Stiftswald Michaelbeuern",
+        "ae": "5m",
+        "owner": "ASKÖ Henndorf Orienteering",
+        "club": "AHD",
+        "creationDate": 2026,
+        "createdBy": ["Josef Wimmer"]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              13.0389869,
+              48.0331938
+            ],
+            [
+              13.0272716,
+              48.0331938
+            ],
+            [
+              13.0272716,
+              48.0198544
+            ],
+            [
+              13.0389869,
+              48.0198544
+            ],
+            [
+              13.0389869,
+              48.0331938
+            ]
+          ]
+        ]
+      }
     }
   ]
 }
