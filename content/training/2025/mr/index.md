@@ -9,7 +9,7 @@ disable_rightbar: true
 
 menu:
   main:
-    weight: 855
+    weight: 891
     name: "Map Run 2025"
     identifier: "mr_25"
     parent: "training"

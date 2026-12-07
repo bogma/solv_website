@@ -9,7 +9,7 @@ disable_rightbar: true
 
 menu:
   main:
-    weight: 858
+    weight: 893
     name: "Print&Train 2024"
     identifier: "pat_24"
     parent: "training"

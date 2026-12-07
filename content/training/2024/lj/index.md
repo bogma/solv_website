@@ -9,7 +9,7 @@ disable_rightbar: true
 
 menu:
   main:
-    weight: 859
+    weight: 894
     name: "Longjoggs 2023/2024"
     identifier: "lj_24"
     parent: "training"
