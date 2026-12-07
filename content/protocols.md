@@ -27,6 +27,16 @@ menu:
 </thead>
 <tbody>
 <tr>
+<td>143</td>
+<td>02.12.2026</td>
+<td><a href="/resources/protocols/SOLVProt_143.pdf">PDF</a></td>
+</tr>
+<tr>
+<td>142</td>
+<td>10.06.2026</td>
+<td><a href="/resources/protocols/SOLVProt_142.pdf">PDF</a></td>
+</tr>
+<tr>
 <td>141</td>
 <td>04.01.2026</td>
 <td><a href="/resources/protocols/SOLVProt_141.pdf">PDF</a></td>
